@@ -11,7 +11,7 @@ I build reproducible analytical pipelines, automated data workflows, and AI-assi
 - Interdisciplinary research in neurophysiology, chronobiology, psychology, and behavior
 
 ## Project
-- [Seleno-Gravitational Rhythm (SGR)](https://github.com/TemaTys/seleno-gravitational-rhythm) — open Python pipeline and cross-city meta-analysis framework based on 106+ million public records
+- [Seleno-Gravitational Rhythm (SGR)](https://github.com/TemaTys/seleno-gravitational-rhythm) — open Python pipeline and cross-national study of the lunar cycle across 140M+ public records (42 daily series, 1979–2025: North America, France, and Great Britain).
 
 ## Links
 - ORCID: https://orcid.org/0009-0006-1974-7894
